@@ -1,0 +1,48 @@
+/* 方案 3「浅砂白」：首屏改成浅色底、深色字，只有页脚是深的。整体最亮、最清爽。 */
+:root {
+  --navy: #2a3c36;
+  --ink: #1f2a27;
+  --mut: #5b6b64;
+  --line: #ddd8cd;
+  --soft: #f4f1ea;
+  --blue: #a63c17;
+  --blue-d: #852f11;
+  --cta: #c4491f;
+  --cta-d: #a33a16;
+
+  /* 首屏与行动区：浅砂色底，文字转深 */
+  --deep-1: #f7f4ec;
+  --deep-2: #f0ebe0;
+  --deep-3: #e8e1d2;
+  --on-deep: #23312c;
+  --on-deep-1: #4e5d57;
+  --on-deep-2: #5d6b64;
+  --hr-deep: #d6cfbf;
+  --line-deep: #2a3c36;
+  --line-deep-h: rgba(42, 60, 54, .08);
+  /* 页脚仍用深色收尾 */
+  --deep-ft: #263330;
+  --deep-ft-line: #3d4b47;
+  --on-deep-3: #c6d0cb;
+  --on-deep-4: #9aa6a1;
+
+  /* 插图：浅底上用中深色描绘，面板保持深色形成对比 */
+  --art-glow1: #ece5d6;
+  --art-glow2: #e3dac8;
+  --art-panel: #2a3c36;
+  --art-axis: #8da49a;
+  --art-line: #e9f0eb;
+  --art-tube-d: #8fa49b;
+  --art-tube-m: #a8bbb1;
+  --art-tube-r: #7d9389;
+  --art-chain: #93a9a0;
+  --art-label: #dde8e2;
+  --art-cap: #3f524b;
+  --art-hot: #c4491f;
+  --art-hot-l: #a63c17;
+  --art-bub1: #ffffff;
+  --art-bub2: #f3f7f4;
+  --art-bub3: #e6ece8;
+}
+/* 浅色首屏上的描边按钮改成深色描边 */
+.hero .btn-line, .cta-band .btn-line { color: var(--on-deep); border-color: var(--line-deep); }
