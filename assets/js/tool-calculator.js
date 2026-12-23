@@ -24,18 +24,18 @@
     var x = function (p) { return L + (p / 14) * (Wd - L - R); };
     var y = function (v) { return T + (1 - (v + mx) / (2 * mx)) * (H - T - B); };
     qs.forEach(function (p, k) { d += (k ? 'L' : 'M') + x(p[0]).toFixed(1) + ' ' + y(p[1]).toFixed(1); });
-    for (ph = 0; ph <= 14; ph += 2) g += '<line x1="' + x(ph) + '" y1="' + T + '" x2="' + x(ph) + '" y2="' + (H - B) + '" stroke="#dcd7cf"/><text x="' + x(ph) + '" y="' + (H - 20) + '" font-size="13" text-anchor="middle" fill="#5a6572">' + ph + '</text>';
+    for (ph = 0; ph <= 14; ph += 2) g += '<line x1="' + x(ph) + '" y1="' + T + '" x2="' + x(ph) + '" y2="' + (H - B) + '" stroke="#d6dde2"/><text x="' + x(ph) + '" y="' + (H - 20) + '" font-size="13" text-anchor="middle" fill="#566773">' + ph + '</text>';
     svg.setAttribute('viewBox', '0 0 ' + Wd + ' ' + H);
     svg.innerHTML = g +
-      '<line x1="' + L + '" y1="' + y(0) + '" x2="' + (Wd - R) + '" y2="' + y(0) + '" stroke="#5a6572" stroke-dasharray="4 3"/>' +
-      '<text x="40" y="' + (y(0) + 4) + '" font-size="13" text-anchor="end" fill="#5a6572">0</text>' +
-      '<text x="40" y="' + (y(mx) + 4) + '" font-size="13" text-anchor="end" fill="#5a6572">+' + mx + '</text>' +
-      '<text x="40" y="' + y(-mx) + '" font-size="13" text-anchor="end" fill="#5a6572">−' + mx + '</text>' +
-      '<text x="' + ((L + Wd - R) / 2) + '" y="' + (H - 2) + '" font-size="13" text-anchor="middle" fill="#5a6572">pH</text>' +
-      '<path d="' + d + '" fill="none" stroke="#161d27" stroke-width="2.5"/>' +
-      '<line x1="' + x(pi) + '" y1="' + T + '" x2="' + x(pi) + '" y2="' + (H - B) + '" stroke="#d4351c" stroke-width="2"/>' +
-      '<circle cx="' + x(pi) + '" cy="' + y(0) + '" r="5" fill="#d4351c"/>' +
-      '<text x="' + (x(pi) + (pi > 9 ? -8 : 8)) + '" y="' + (T + 14) + '" font-size="14" font-weight="700" fill="#d4351c" text-anchor="' + (pi > 9 ? 'end' : 'start') + '">pI ' + pi.toFixed(2) + '</text>';
+      '<line x1="' + L + '" y1="' + y(0) + '" x2="' + (Wd - R) + '" y2="' + y(0) + '" stroke="#566773" stroke-dasharray="4 3"/>' +
+      '<text x="40" y="' + (y(0) + 4) + '" font-size="13" text-anchor="end" fill="#566773">0</text>' +
+      '<text x="40" y="' + (y(mx) + 4) + '" font-size="13" text-anchor="end" fill="#566773">+' + mx + '</text>' +
+      '<text x="40" y="' + y(-mx) + '" font-size="13" text-anchor="end" fill="#566773">−' + mx + '</text>' +
+      '<text x="' + ((L + Wd - R) / 2) + '" y="' + (H - 2) + '" font-size="13" text-anchor="middle" fill="#566773">pH</text>' +
+      '<path d="' + d + '" fill="none" stroke="#2d4150" stroke-width="2.5"/>' +
+      '<line x1="' + x(pi) + '" y1="' + T + '" x2="' + x(pi) + '" y2="' + (H - B) + '" stroke="#c44a1c" stroke-width="2"/>' +
+      '<circle cx="' + x(pi) + '" cy="' + y(0) + '" r="5" fill="#c44a1c"/>' +
+      '<text x="' + (x(pi) + (pi > 9 ? -8 : 8)) + '" y="' + (T + 14) + '" font-size="14" font-weight="700" fill="#c44a1c" text-anchor="' + (pi > 9 ? 'end' : 'start') + '">pI ' + pi.toFixed(2) + '</text>';
   }
 
   function run() {

@@ -2,45 +2,45 @@
 :root {
   color-scheme: light;
   /* 主色与文字 */
-  --navy: #161d27;      /* 标题色 */
-  --ink: #1b232d;
-  --mut: #5a6572;
-  --line: #dcd7cf;
-  --soft: #f5f3ef;      /* 浅色区块底 */
-  --blue: #b82a14;      /* 链接与强调（变量名沿用） */
-  --blue-d: #8f2010;
-  --cta: #d4351c;
-  --cta-d: #b02a15;
+  --navy: #2d4150;      /* 标题色 */
+  --ink: #1f2a33;
+  --mut: #566773;
+  --line: #d6dde2;
+  --soft: #eef2f5;      /* 浅色区块底 */
+  --blue: #b4461e;      /* 链接与强调（变量名沿用） */
+  --blue-d: #933718;
+  --cta: #c44a1c;
+  --cta-d: #a33c15;
   /* 深色区块：首屏、行动区、页脚、表头 */
-  --deep-1: #12171d;
-  --deep-2: #1c242e;
-  --deep-3: #2a3441;
-  --deep-ft: #12171d;
-  --deep-ft-line: #2a323d;
+  --deep-1: #243744;
+  --deep-2: #2d4150;
+  --deep-3: #3b5466;
+  --deep-ft: #20313d;
+  --deep-ft-line: #3a5162;
   --on-deep: #ffffff;
-  --on-deep-1: #d0d6de;
-  --on-deep-2: #9aa6b3;
-  --on-deep-3: #b8c0ca;
-  --on-deep-4: #8d97a3;
+  --on-deep-1: #d3dde4;
+  --on-deep-2: #a1b4c0;
+  --on-deep-3: #c0ced8;
+  --on-deep-4: #94a8b5;
   --th-bg: var(--navy);
   --th-ink: #fff;
   /* 首屏插图 */
-  --art-glow1: #2b3441;
-  --art-glow2: #3d4858;
-  --art-panel: #0d1217;
-  --art-axis: #6d7886;
-  --art-line: #e3e7ec;
-  --art-tube-d: #9aa7b6;
-  --art-tube-m: #aeb8c4;
-  --art-tube-r: #c9d0d8;
-  --art-chain: #c3cbd5;
-  --art-label: #d5dbe2;   /* 面板内的标签，始终浅色 */
-  --art-cap: #d5dbe2;     /* 首屏底色上的说明文字 */
-  --art-hot: #e24a2b;
-  --art-hot-l: #ffd4c6;
-  --art-bub1: #f3f5f7;
-  --art-bub2: #e9ecef;
-  --art-bub3: #dde1e6;
+  --art-glow1: #3b5466;
+  --art-glow2: #4d6b80;
+  --art-panel: #1a2833;
+  --art-axis: #85a0b1;
+  --art-line: #e7eef3;
+  --art-tube-d: #a2b7c4;
+  --art-tube-m: #b7c8d2;
+  --art-tube-r: #cfdbe3;
+  --art-chain: #c9d7df;
+  --art-label: #dae4ea;   /* 面板内的标签，始终浅色 */
+  --art-cap: #dae4ea;     /* 首屏底色上的说明文字 */
+  --art-hot: #e4622f;
+  --art-hot-l: #ffd8c5;
+  --art-bub1: #f5f8fa;
+  --art-bub2: #eaf0f4;
+  --art-bub3: #dde6ec;
   --font: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC", "WenQuanYi Micro Hei", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 * { box-sizing: border-box; min-width: 0; }

@@ -50,16 +50,16 @@
     var d = '', k, g = '', rects = '';
     prof.forEach(function (v, i) { d += (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(v).toFixed(1); });
     chosen.forEach(function (c, idx) {
-      rects += '<rect x="' + x(c.start) + '" y="' + T + '" width="' + Math.max(3, x(c.end - 1) - x(c.start)) + '" height="' + (H - T - B) + '" fill="#d4351c" opacity=".14"/>' +
-        '<text x="' + ((x(c.start) + x(c.end - 1)) / 2) + '" y="' + (T + 14) + '" font-size="14" font-weight="700" text-anchor="middle" fill="#9f2410">' + (idx + 1) + '</text>';
+      rects += '<rect x="' + x(c.start) + '" y="' + T + '" width="' + Math.max(3, x(c.end - 1) - x(c.start)) + '" height="' + (H - T - B) + '" fill="#c44a1c" opacity=".14"/>' +
+        '<text x="' + ((x(c.start) + x(c.end - 1)) / 2) + '" y="' + (T + 14) + '" font-size="14" font-weight="700" text-anchor="middle" fill="#933718">' + (idx + 1) + '</text>';
     });
-    for (k = lo; k <= hi; k++) g += '<line x1="' + L + '" y1="' + y(k) + '" x2="' + (Wd - R) + '" y2="' + y(k) + '" stroke="#dcd7cf"/><text x="40" y="' + (y(k) + 4) + '" font-size="13" text-anchor="end" fill="#5a6572">' + k + '</text>';
+    for (k = lo; k <= hi; k++) g += '<line x1="' + L + '" y1="' + y(k) + '" x2="' + (Wd - R) + '" y2="' + y(k) + '" stroke="#d6dde2"/><text x="40" y="' + (y(k) + 4) + '" font-size="13" text-anchor="end" fill="#566773">' + k + '</text>';
     var ticks = Math.min(6, n), t = '';
-    for (k = 0; k <= ticks; k++) { var pos = Math.round(k * (n - 1) / ticks); t += '<text x="' + x(pos) + '" y="' + (H - 12) + '" font-size="13" text-anchor="middle" fill="#5a6572">' + (pos + 1) + '</text>'; }
+    for (k = 0; k <= ticks; k++) { var pos = Math.round(k * (n - 1) / ticks); t += '<text x="' + x(pos) + '" y="' + (H - 12) + '" font-size="13" text-anchor="middle" fill="#566773">' + (pos + 1) + '</text>'; }
     svg.setAttribute('viewBox', '0 0 ' + Wd + ' ' + H);
     svg.innerHTML = g + rects + t +
-      '<line x1="' + L + '" y1="' + y(0) + '" x2="' + (Wd - R) + '" y2="' + y(0) + '" stroke="#5a6572" stroke-dasharray="4 3"/>' +
-      '<path d="' + d + '" fill="none" stroke="#161d27" stroke-width="2.2"/>';
+      '<line x1="' + L + '" y1="' + y(0) + '" x2="' + (Wd - R) + '" y2="' + y(0) + '" stroke="#566773" stroke-dasharray="4 3"/>' +
+      '<path d="' + d + '" fill="none" stroke="#2d4150" stroke-width="2.2"/>';
   }
 
   function run() {
